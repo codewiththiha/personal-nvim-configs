@@ -46,7 +46,7 @@ mv ~/.local/state/nvim ~/.local/state/nvim.bak
 2.  **Clone the Repository**:
 
     ```bash
-    git clone https://github.com/yourusername/your-repo-name.git ~/.config/nvim
+    git clone https://github.com/codewiththiha/personal-nvim-configs.git ~/.config/nvim
     ```
 
 3.  **Start Neovim**:
